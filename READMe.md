@@ -83,9 +83,7 @@ Note: The enquiry form is a front-end demonstration. It does not send data to a 
 
 Desktop View
 
-Add your desktop screenshot here.
 
-"Desktop Screenshot" (screenshots/desktop.png)
 
 ![Desktop Screenshot](screenshots/desktop.png)
 
