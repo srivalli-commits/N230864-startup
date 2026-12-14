@@ -93,7 +93,5 @@ GitHub Pages Link: https://srivalli-commits.github.io/N230864-startup/
 
 12. Repository
 
-GitHub Repository: https://github.com/srivalli-commits/N230864-startup
-
----
+[View GitHub Repository](https://github.com/srivalli-commits/N230864-startup)
 
