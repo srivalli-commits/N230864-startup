@@ -89,11 +89,10 @@ Desktop View
 
 11. Live Website
 
-GitHub Pages Link: Add your published website URL here.
+GitHub Pages Link: https://srivalli-commits.github.io/N230864-startup/
 
 12. Repository
 
-GitHub Repository: Add your public GitHub repository URL here.
-
+GitHub Repository: https://github.com/srivalli-commits/N230864-startup
 ---
 
