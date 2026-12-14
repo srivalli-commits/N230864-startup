@@ -1,0 +1,476 @@
+/* =========================================
+   A HOME IN EVERY BITE
+   Traditional flavours, made with love.
+   ========================================= */
+
+/* 1. COLOUR PALETTE */
+:root {
+    --primary: #48283D;
+    --background: #F3F0E5;
+    --accent: #B87352;
+    --green: #A9B18A;
+    --text: #493B35;
+    --white: #FFFFFF;
+    --light-purple: #E8DFE5;
+    --cream: #F3F0E5;
+}
+
+/* 2. RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+section {
+    padding: 75px 5%;
+}
+
+h2 {
+    color: var(--primary);
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+section > p {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+/* 3. HEADER AND LOGO */
+header {
+    background-color: #471937;
+    color: var(--cream);
+    min-height: 105px;
+    padding: 12px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    border-bottom: 3px solid var(--accent);
+}
+
+/* Logo container */
+.logo {
+    display: flex;
+    align-items: center;
+    background:transparent;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+/* Logo image */
+.logo img {
+    width: 190px;
+    height: 78px;
+    object-fit: contain;
+    background:transparent;
+    border-radius: 8px;
+}
+
+/* If the logo is directly an image with class logo */
+img.logo {
+    width: 190px;
+    height: 78px;
+    object-fit: contain;
+    
+    border-radius: 8px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--cream);
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--green);
+}
+
+/* 4. HERO SECTION */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    min-height: 570px;
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.tagline {
+    color: var(--accent);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    color: var(--primary);
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content > p:not(.tagline) {
+    font-size: 17px;
+    margin-bottom: 28px;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    height: 420px;
+    object-fit: cover;
+    border: 5px solid var(--white);
+    outline: 2px solid var(--accent);
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(72, 40, 61, 0.16);
+}
+
+/* 5. BUTTON */
+.btn {
+    display: inline-block;
+    background-color: var(--accent);
+    color: var(--white);
+    padding: 13px 28px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    border: 2px solid var(--accent);
+}
+
+.btn:hover {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    transform: translateY(-3px);
+}
+
+/* 6. ABOUT SECTION */
+.about {
+    background-color: var(--light-purple);
+    text-align: center;
+}
+
+.about p {
+    max-width: 850px;
+    margin: 0 auto;
+    font-size: 16px;
+}
+
+/* 7. PRODUCTS SECTION */
+.products {
+    text-align: center;
+}
+
+.products > p {
+    margin-bottom: 40px;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 28px;
+    text-align: left;
+}
+
+.product-card {
+    background-color: var(--white);
+    overflow: hidden;
+    border: 1px solid var(--light-purple);
+    border-bottom: 4px solid var(--green);
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(72, 40, 61, 0.09);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 28px rgba(72, 40, 61, 0.17);
+}
+
+.product-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-bottom: 3px solid var(--accent);
+}
+
+.product-card h3 {
+    color: var(--primary);
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    padding: 15px 15px 5px;
+}
+
+.product-card p {
+    font-size: 13px;
+    padding: 0 15px 20px;
+}
+
+/* 8. GALLERY SECTION */
+.gallery {
+    background-color: var(--light-purple);
+    text-align: center;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.gallery-container img {
+    height: 230px;
+    object-fit: cover;
+    border: 4px solid var(--white);
+    outline: 2px solid var(--accent);
+    border-radius: 13px;
+    box-shadow: 0 7px 18px rgba(72, 40, 61, 0.12);
+    transition: transform 0.3s ease;
+}
+
+.gallery-container img:hover {
+    transform: scale(1.04);
+}
+
+/* 9. HOW IT WORKS */
+.how-it-works {
+    text-align: center;
+}
+
+.steps-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.step {
+    flex: 1;
+    min-width: 200px;
+    background-color: var(--white);
+    padding: 28px;
+    border-radius: 12px;
+    border-bottom: 4px solid var(--green);
+    box-shadow: 0 5px 18px rgba(72, 40, 61, 0.08);
+}
+
+.step h3 {
+    color: var(--primary);
+    margin-bottom: 10px;
+    font-family: 'Playfair Display', serif;
+}
+
+/* 10. PRICING SECTION */
+.pricing {
+    background-color: var(--light-purple);
+    text-align: center;
+}
+
+.pricing table {
+    width: 100%;
+    max-width: 850px;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.pricing th,
+.pricing td {
+    padding: 15px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.pricing th {
+    background-color: var(--primary);
+    color: var(--cream);
+}
+
+.pricing tr:hover {
+    background-color: var(--background);
+}
+
+/* 11. CONTACT SECTION */
+.contact {
+    text-align: center;
+}
+
+.contact form {
+    max-width: 600px;
+    margin: 30px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: left;
+}
+
+.contact label {
+    font-weight: 500;
+    color: var(--primary);
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    background-color: var(--white);
+}
+
+.contact textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+    outline: 2px solid var(--green);
+    border-color: var(--primary);
+}
+
+.contact button {
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+#formMessage {
+    margin-top: 15px;
+    color: var(--primary);
+    font-weight: 600;
+}
+
+/* 12. FOOTER */
+footer {
+    background-color: var(--primary);
+    color: var(--cream);
+    text-align: center;
+    padding: 30px 15px;
+    border-top: 3px solid var(--accent);
+}
+
+footer h2 {
+    color: var(--cream);
+    font-family: 'Playfair Display', serif;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+/* 13. RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+    .hero {
+        gap: 30px;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .product-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 45px;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-image img {
+        height: 280px;
+    }
+
+    h2 {
+        font-size: 27px;
+    }
+
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-container img {
+        height: 160px;
+    }
+
+    .pricing {
+        overflow-x: auto;
+    }
+
+    .pricing table {
+        min-width: 500px;
+    }
+}
